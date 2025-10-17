@@ -1,0 +1,221 @@
+/* === GLOBAL STYLING === */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #c40000, #8b0000);
+  font-family: 'Poppins', Arial, sans-serif;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+/* === HEADER === */
+.head {
+  height: 70px;
+  width: 100%;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+.head img {
+  height: 55px;
+}
+
+.btn1 {
+  background: none;      
+  border: none;        
+  color: rgb(0, 0, 0);           
+  text-decoration: none;  
+  cursor: pointer;         
+  font-size: 16px;    
+  padding: 10px 15px;  
+  margin-right: 5px;
+}
+
+.btn1:hover {
+  background: #a50000;
+  color: white;
+  border-radius: 6px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  transform: scale(1.1); 
+}
+
+/* MAIN BOX  */
+.box {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 600px;
+  box-sizing: border-box;
+  margin-top: 100px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.box h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #c40000;
+}
+
+/* INPUT FIELDS */
+.input {
+  display: flex;
+  align-items: center;
+  margin: 14px 0;
+}
+
+.input span {
+  width: 160px;   
+  text-align: right;
+  margin-right: 15px;
+  font-weight: 600;
+}
+
+.input input {
+  flex: 1;        
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.input input:focus {
+  border-color: #c40000;
+  box-shadow: 0 0 3px rgba(196, 0, 0, 0.4);
+  outline: none;
+}
+
+/* BUTTONS */
+.btn {
+  margin-top: 25px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #c40000;
+  color: white;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 16px;
+  font-weight: 500;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn:hover {
+  background: #a50000;
+  transform: scale(1.1); /* grow by 10% */
+}
+
+/* RECEIPT */
+.modal {
+  display: none; 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100vw; 
+  height: 100vh; 
+  background: rgba(0,0,0,0.6); 
+  align-items: center; 
+  justify-content: center;
+  z-index: 999;
+}
+
+.receipt {
+  border: 1px solid #ddd;
+  padding: 30px;
+  border-radius: 10px;
+  width: 480px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.receipt h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #c40000;
+  font-size: 22px;
+}
+
+.receipt ul {
+  padding: 0;
+  list-style: none;
+}
+
+.receipt li {
+  margin: 8px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+/* Receipt footer */
+.receipt-footer {
+  margin-top: 25px;
+  font-size: 14px;
+  text-align: center;
+  color: #666;
+}
+
+/* Close & Print Buttons */
+.receipt .close-btn, .receipt .print-btn {
+  position: absolute;
+  top: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.receipt .close-btn {
+  right: 10px;
+  background: #ddd;
+}
+
+.receipt .print-btn {
+  right: 70px;
+  background: #c40000;
+  color: #fff;
+}
+
+.receipt .print-btn:hover {
+  background: #a50000;
+}
+
+.receipt .close-btn:hover {
+  background: #bbb;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Hide up & down arrows in number fields */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
